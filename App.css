@@ -1,0 +1,125 @@
+.bottom h1{
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.bottom{
+    width: 350px;
+    margin: auto;
+    text-align: center;
+}
+.bottom{
+  width:350px;
+  margin:auto;
+}
+
+.bottom a{
+  width:100%;
+  display:block;
+}
+
+.create-btn{
+    width:100%;
+    padding:15px;
+    background:#6C25FF;
+    color:white;
+    border:none;
+    border-radius:8px;
+    margin-top:20px;
+    cursor:pointer;
+}
+
+.login-btn{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:8px;
+  margin-top:10px;
+}
+.register-page{
+   width:350px;
+   margin:auto;
+   padding:20px;
+}
+
+.register-page input{
+   width:100%;
+   display:block;
+   margin-bottom:15px;
+}
+.register-page h1{
+    font-size:40px;
+    line-height:1.2;
+    margin-bottom:10px;
+    text-align: center;
+}
+
+.register-page label{
+    display:block;
+    margin-bottom:20px;
+}
+
+.register-page input[type="radio"]{
+    width:auto;
+    display:inline;
+    margin-right:5px;
+}
+
+.register-page button{
+    width:100%;
+    padding:15px;
+    background:#6c25ff;
+    color:white;
+    border:none;
+    border-radius:8px;
+    margin-top:20px;
+}
+.register-page{
+    width:400px;
+    margin:50px auto;
+    padding:20px;
+}
+
+.register-page h1{
+    font-size:40px;
+    line-height:1.2;
+    margin-bottom:20px;
+    text-align:left;
+}
+
+.register-page input[type="text"],
+.register-page input[type="email"],
+.register-page input[type="password"]{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    box-sizing:border-box;
+}
+
+.register-page button{
+    width:100%;
+    padding:15px;
+    background:#6c25ff;
+    color:white;
+    border:none;
+    border-radius:8px;
+    margin-top:20px;
+}
+.register-page{
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    display:flex;
+    flex-direction:column;
+}
+
+.create-btn{
+    width: 100%;
+    padding: 15px;
+    background: #6C25FF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+}
